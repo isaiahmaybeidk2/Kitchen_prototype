@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://cyyulabmcfhg3"]
+
+[ext_resource type="Script" uid="uid://cc020ka4uhdb6" path="res://kitchen_protype.gd" id="1_bosn2"]
+
+[node name="Kitchen" type="Node2D" unique_id=957574176]
+script = ExtResource("1_bosn2")
+
+[node name="OrderLabel" type="Label" parent="." unique_id=883041051]
+offset_left = 53.0
+offset_top = 64.0
+offset_right = 160.0
+offset_bottom = 113.0
+text = "Order: Burger
+"
+
+[node name="Bunbutton" type="Button" parent="." unique_id=761445610]
+offset_left = 107.0
+offset_top = 534.0
+offset_right = 146.0
+offset_bottom = 565.0
+text = "Bun"
+
+[node name="PattyButton" type="Button" parent="." unique_id=1521036436]
+offset_left = 860.0
+offset_top = 534.0
+offset_right = 909.0
+offset_bottom = 565.0
+text = "Patty"
+
+[node name="CheeseButton" type="Button" parent="." unique_id=1197409810]
+offset_left = 517.0
+offset_top = 567.0
+offset_right = 581.0
+offset_bottom = 598.0
+text = "Cheese"
+
+[node name="ServeButton" type="Button" parent="." unique_id=663002744]
+offset_left = 508.0
+offset_top = 329.0
+offset_right = 559.0
+offset_bottom = 360.0
+text = "Serve"
+
+[connection signal="pressed" from="Bunbutton" to="." method="_on_bunbutton_pressed"]
+[connection signal="pressed" from="PattyButton" to="." method="_on_patty_button_pressed"]
+[connection signal="pressed" from="CheeseButton" to="." method="_on_cheese_button_pressed"]
+[connection signal="pressed" from="ServeButton" to="." method="_on_serve_button_pressed"]
