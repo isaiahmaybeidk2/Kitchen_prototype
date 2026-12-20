@@ -31,8 +31,10 @@ func _on_serve_button_pressed():
 	
 	plate.clear()
 	await get_tree().create_timer(1.2).timeout
-	get_tree().change_scene_to_file("res://counter.tscn")
-	
+	if Gamedata.friendship == 30:
+		get_tree().change_scene_to_file("res://cutscene.tscn")
+	else:
+		get_tree().change_scene_to_file("res://counter.tscn")
 	
 	if sorted_plate == sorted_recipe:
 		print("YUMMY! +10 friendship! ")
