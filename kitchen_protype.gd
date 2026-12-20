@@ -1,0 +1,47 @@
+extends Node2D
+
+var recipes = { 
+	"Burger": ["Bun", "Patty"],
+	"Cheeseburger": ["Bun", "Patty", "Cheese"]
+}
+var current_order = "Burger"
+var plate = []
+
+func _on_bunbutton_pressed():
+	plate.append("Bun")
+	print("Plate: ", plate)
+func _on_patty_button_pressed():
+	plate.append("Patty")
+	print("Plate: ", plate)
+func _on_cheese_button_pressed():
+	plate.append("Cheese")
+	print("Plate: ", plate)
+func _on_serve_button_pressed():
+	# Flexible order check 
+	var sorted_plate = plate.duplicate()
+	var sorted_recipe = recipes[Gamedata.current_order].duplicate()
+	sorted_plate.sort()
+	sorted_recipe.sort()
+	
+	if sorted_plate == sorted_recipe:
+		Gamedata.friendship += 10 
+		$OrderLabel.text = "YUMYMYMYMYM! + 10 friendship!"
+	else:
+		$OrderLabel.text = "Wrong ingredients"
+	
+	plate.clear()
+	await get_tree().create_timer(1.2).timeout
+	get_tree().change_scene_to_file("res://counter.tscn")
+	
+	
+	if sorted_plate == sorted_recipe:
+		print("YUMMY! +10 friendship! ")
+	else:
+		print("... its the wrong ingredients! ")
+		
+	
+	plate.clear()
+	
+func _ready():
+	var steps = "+".join(recipes[Gamedata.current_order])
+	$OrderLabel.text = "Order: " + Gamedata.current_order + " ("+ steps +")"

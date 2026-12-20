@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://d2xpjatoov5py"]
+
+[ext_resource type="Script" uid="uid://btmxpmt7y5n71" path="res://counter.gd" id="1_wcxvy"]
+
+[node name="Counter" type="Control" unique_id=1381624224]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wcxvy")
+
+[node name="CustomerBox" type="ColorRect" parent="." unique_id=407323949]
+layout_mode = 0
+offset_left = 177.0
+offset_top = 160.0
+offset_right = 217.0
+offset_bottom = 200.0
+
+[node name="Label" type="Label" parent="." unique_id=1703098344]
+layout_mode = 0
+offset_left = 409.0
+offset_top = 118.0
+offset_right = 449.0
+offset_bottom = 141.0
+text = "\"Hey! Can I get  a chessburger PLZPZLPZLPZ.\" "
+
+[node name="KitchenButton" type="Button" parent="." unique_id=1693777907]
+layout_mode = 0
+offset_left = 784.0
+offset_top = 471.0
+offset_right = 792.0
+offset_bottom = 479.0
+text = "Go to kitchen
+"
+
+[connection signal="pressed" from="KitchenButton" to="." method="_on_kitchen_button_pressed"]
