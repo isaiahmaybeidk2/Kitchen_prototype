@@ -14,4 +14,4 @@ func _ready():
 	]
 	
 func _on_kitchen_button_pressed():
-	get_tree().change_scene_to_file("res://Kitchen_protype.tscn")
+	get_tree().change_scene_to_file("res://Kitchen_prototype.tscn")

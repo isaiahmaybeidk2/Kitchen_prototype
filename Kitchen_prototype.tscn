@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://cyyulabmcfhg3"]
 
-[ext_resource type="Script" uid="uid://cc020ka4uhdb6" path="res://kitchen_protype.gd" id="1_bosn2"]
+[ext_resource type="Script" uid="uid://cc020ka4uhdb6" path="res://kitchen_prototype.gd" id="1_lr65g"]
 
 [node name="Kitchen" type="Node2D" unique_id=957574176]
-script = ExtResource("1_bosn2")
+script = ExtResource("1_lr65g")
 
 [node name="OrderLabel" type="Label" parent="." unique_id=883041051]
 offset_left = 53.0
