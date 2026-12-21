@@ -17,6 +17,7 @@ func _on_cheese_button_pressed():
 	plate.append("Cheese")
 	print("Plate: ", plate)
 func _on_serve_button_pressed():
+	$Timer.stop()
 	# Flexible order check 
 	var sorted_plate = plate.duplicate()
 	var sorted_recipe = recipes[Gamedata.current_order].duplicate()
@@ -48,3 +49,15 @@ func _on_serve_button_pressed():
 func _ready():
 	var steps = "+".join(recipes[Gamedata.current_order])
 	$OrderLabel.text = "Order: " + Gamedata.current_order + " ("+ steps +")"
+
+func _process(_delta):
+	if not $Timer.is_stopped():
+		var steps = "+".join(recipes[Gamedata.current_order])
+		$OrderLabel.text = "Order: " + Gamedata.current_order + " (" + steps + ")\nTime Left: " + str(ceil($Timer.time_left)) + "s"
+
+func _on_timer_timeout() -> void:
+	Gamedata.friendship -= 10 
+	$OrderLabel.text = "Time's up! -10 Friendship!" 
+	plate.clear()
+	await get_tree().create_timer(1.2).timeout 
+	get_tree().change_scene_to_file("res://counter.tscn")

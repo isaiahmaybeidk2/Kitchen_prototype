@@ -6,7 +6,7 @@ func _ready():
 	Gamedata.current_regular = Gamedata.regulars.pick_random()
 	Gamedata.current_order = orders.pick_random()
 	$CustomerBox.color = Gamedata.current_regular["color"]
-	$Label.text = "Friendship: %s | Coins: %s\n%s: %s\n(order: %s)" % [ 
+	$Label.text = "Goal: Serve 3 orders (30 Friendship) for Cutscene!\nTip: Save 20 Coins to buy the Tip Jar upgrade.\n\nFriendship: %s/3 | Coins: %s\n%s: %s\n(order: %s)" % [ 
 		Gamedata.friendship,
 		Gamedata.coins,
 		Gamedata.current_regular["name"],
