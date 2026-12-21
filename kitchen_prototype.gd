@@ -24,7 +24,8 @@ func _on_serve_button_pressed():
 	sorted_recipe.sort()
 	
 	if sorted_plate == sorted_recipe:
-		Gamedata.friendship += 10 
+		Gamedata.friendship += 10
+		Gamedata.coins += 10 +Gamedata.bonus_coins 
 		$OrderLabel.text = "YUMYMYMYMYM! + 10 friendship!"
 	else:
 		$OrderLabel.text = "Wrong ingredients"

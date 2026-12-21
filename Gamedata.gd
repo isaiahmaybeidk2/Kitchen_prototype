@@ -3,6 +3,9 @@ extends Node
 var current_order = "Burger"
 var friendship = 0 
 
+var coins = 0 
+var bonus_coins = 0 
+
 var regulars = [
 	{"name": "Analyst", "color": Color.DODGER_BLUE, "line": "Statistically, your Burger is optimal."},
 	{"name": "Diplomat", "color": Color.CRIMSON, "line": "oh-um, could I trouble you for a cheeseburger?"},
