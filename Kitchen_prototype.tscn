@@ -28,11 +28,18 @@ offset_bottom = 565.0
 text = "Patty"
 
 [node name="CheeseButton" type="Button" parent="." unique_id=1197409810]
-offset_left = 517.0
-offset_top = 567.0
-offset_right = 581.0
-offset_bottom = 598.0
+offset_left = 313.0
+offset_top = 565.0
+offset_right = 377.0
+offset_bottom = 596.0
 text = "Cheese"
+
+[node name="BBQButton" type="Button" parent="." unique_id=1337479440]
+offset_left = 661.0
+offset_top = 564.0
+offset_right = 734.0
+offset_bottom = 595.0
+text = "BBQ Dip"
 
 [node name="ServeButton" type="Button" parent="." unique_id=663002744]
 offset_left = 508.0
@@ -49,5 +56,6 @@ autostart = true
 [connection signal="pressed" from="Bunbutton" to="." method="_on_bunbutton_pressed"]
 [connection signal="pressed" from="PattyButton" to="." method="_on_patty_button_pressed"]
 [connection signal="pressed" from="CheeseButton" to="." method="_on_cheese_button_pressed"]
+[connection signal="pressed" from="BBQButton" to="." method="_on_bbq_button_pressed"]
 [connection signal="pressed" from="ServeButton" to="." method="_on_serve_button_pressed"]
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

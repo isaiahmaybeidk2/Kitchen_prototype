@@ -2,8 +2,10 @@ extends Node2D
 
 var recipes = { 
 	"Burger": ["Bun", "Patty"],
-	"Cheeseburger": ["Bun", "Patty", "Cheese"]
+	"Cheeseburger": ["Bun", "Patty", "Cheese"],
+	"BBQ Burger": ["Bun", "Patty", "BBQ"]
 }
+
 var current_order = "Burger"
 var plate = []
 
@@ -16,6 +18,9 @@ func _on_patty_button_pressed():
 func _on_cheese_button_pressed():
 	plate.append("Cheese")
 	print("Plate: ", plate)
+
+
+
 func _on_serve_button_pressed():
 	$Timer.stop()
 	# Flexible order check 
@@ -29,7 +34,7 @@ func _on_serve_button_pressed():
 		Gamedata.coins += 10 +Gamedata.bonus_coins 
 		$OrderLabel.text = "YUMYMYMYMYM! + 10 friendship!"
 	else:
-		$OrderLabel.text = "Wrong ingredients"
+		$OrderLabel.text = "um no bro try again -10 friendship"
 	
 	plate.clear()
 	await get_tree().create_timer(1.2).timeout
@@ -41,7 +46,7 @@ func _on_serve_button_pressed():
 	if sorted_plate == sorted_recipe:
 		print("YUMMY! +10 friendship! ")
 	else:
-		print("... its the wrong ingredients! ")
+		print("... its the wrong ingredients. ;-; ")
 		
 	
 	plate.clear()
@@ -61,3 +66,8 @@ func _on_timer_timeout() -> void:
 	plate.clear()
 	await get_tree().create_timer(1.2).timeout 
 	get_tree().change_scene_to_file("res://counter.tscn")
+
+
+func _on_bbq_button_pressed() -> void:
+	plate.append("BBQ")
+	print("Plate: ", plate)

@@ -5,6 +5,7 @@ var friendship = 0
 
 var coins = 0 
 var bonus_coins = 0 
+var day = 1 
 
 var regulars = [
 	{"name": "Analyst", "color": Color.DODGER_BLUE, "line": "Statistically, your Burger is optimal."},

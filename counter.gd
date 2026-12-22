@@ -3,6 +3,11 @@ extends Control
 var orders = ["Burger", "Cheeseburger"]
 
 func _ready():
+	if Gamedata.day >= 2: 
+		orders = ["Burger", "Cheeseburger", "BBQ Burger"]
+	elif Gamedata.day >= 3: 
+		orders = ["Burger", "Cheeseburger", "Fries", "Deluxe"]
+	
 	Gamedata.current_regular = Gamedata.regulars.pick_random()
 	Gamedata.current_order = orders.pick_random()
 	$CustomerBox.color = Gamedata.current_regular["color"]

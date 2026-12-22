@@ -13,16 +13,18 @@ script = ExtResource("1_ye7fo")
 
 [node name="Label" type="Label" parent="." unique_id=1049225333]
 layout_mode = 0
-offset_left = 557.0
-offset_top = 291.0
-offset_right = 597.0
+offset_left = 450.0
+offset_top = 257.0
+offset_right = 761.0
 offset_bottom = 314.0
 
 [node name="Button" type="Button" parent="." unique_id=806936925]
 layout_mode = 0
-offset_left = 998.0
-offset_top = 568.0
+offset_left = 901.0
+offset_top = 539.0
 offset_right = 1006.0
 offset_bottom = 576.0
+theme_override_font_sizes/font_size = 23
+text = "Next"
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
