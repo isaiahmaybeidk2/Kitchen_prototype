@@ -52,6 +52,7 @@ func _on_serve_button_pressed():
 	plate.clear()
 	
 func _ready():
+	$BBQButton.visible = Gamedata.day >= 2 
 	var steps = "+".join(recipes[Gamedata.current_order])
 	$OrderLabel.text = "Order: " + Gamedata.current_order + " ("+ steps +")"
 

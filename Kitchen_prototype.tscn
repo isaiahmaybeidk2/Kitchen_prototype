@@ -28,17 +28,17 @@ offset_bottom = 565.0
 text = "Patty"
 
 [node name="CheeseButton" type="Button" parent="." unique_id=1197409810]
-offset_left = 313.0
-offset_top = 565.0
-offset_right = 377.0
-offset_bottom = 596.0
+offset_left = 358.0
+offset_top = 578.0
+offset_right = 422.0
+offset_bottom = 609.0
 text = "Cheese"
 
 [node name="BBQButton" type="Button" parent="." unique_id=1337479440]
-offset_left = 661.0
-offset_top = 564.0
-offset_right = 734.0
-offset_bottom = 595.0
+offset_left = 636.0
+offset_top = 578.0
+offset_right = 709.0
+offset_bottom = 609.0
 text = "BBQ Dip"
 
 [node name="ServeButton" type="Button" parent="." unique_id=663002744]
