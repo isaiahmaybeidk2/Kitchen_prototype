@@ -3,6 +3,7 @@ extends Control
 var orders = ["Burger", "Cheeseburger"]
 
 func _ready():
+	$DecorBox.visible = Gamedata.has_decoration
 	if Gamedata.day >= 2: 
 		orders = ["Burger", "Cheeseburger", "BBQ Burger"]
 	elif Gamedata.day >= 3: 
@@ -48,4 +49,16 @@ func _on_time_button_pressed() -> void:
 			Gamedata.current_order
 		]
 	
-	
+func _on_decor_button_pressed() -> void:
+	if Gamedata.coins >= 25:
+		Gamedata.coins -= 25
+		Gamedata.has_decoration = true 
+		$DecorBox.visible = true 
+		 
+		
+		$label.text = "Decoration : %s | Coins %s" % [ 
+			Gamedata.has_decoration,
+			Gamedata.coins 
+			
+		]
+	# "name": "DECORSHOP!", "color": Color.DARK_RED,

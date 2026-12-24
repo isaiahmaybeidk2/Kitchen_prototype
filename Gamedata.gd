@@ -8,6 +8,7 @@ var bonus_coins = 0
 var day = 1 
 var total_friendship = 0
 var extra_time =  0   
+var has_decoration = false 
 
 
 var regulars = [

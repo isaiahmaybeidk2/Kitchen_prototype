@@ -37,22 +37,43 @@ text = "Go to kitchen
 
 [node name="UpgradeButton" type="Button" parent="." unique_id=1359344215]
 layout_mode = 0
-offset_left = 184.0
-offset_top = 433.0
-offset_right = 388.0
-offset_bottom = 464.0
+offset_left = 110.0
+offset_top = 514.0
+offset_right = 314.0
+offset_bottom = 545.0
 text = "Upgrade Tip Jar (20 coins)"
 
 [node name="TimeButton" type="Button" parent="." unique_id=187339612]
 layout_mode = 0
-offset_left = 222.0
-offset_top = 364.0
-offset_right = 426.0
-offset_bottom = 395.0
+offset_left = 106.0
+offset_top = 477.0
+offset_right = 310.0
+offset_bottom = 508.0
 theme_override_font_sizes/font_size = 16
 text = "More Time (15 coins) "
+
+[node name="DecorButton" type="Button" parent="." unique_id=1723137592]
+layout_mode = 0
+offset_left = 106.0
+offset_top = 556.0
+offset_right = 310.0
+offset_bottom = 587.0
+theme_override_font_sizes/font_size = 16
+text = "Shop Decor (25 ciubs )"
+
+[node name="DecorBox" type="ColorRect" parent="." unique_id=423792978]
+visible = false
+layout_mode = 0
+offset_left = 64.0
+offset_top = 557.0
+offset_right = 94.0
+offset_bottom = 586.0
+color = Color(0.3625, 0.046137616, 0, 1)
 
 [connection signal="pressed" from="KitchenButton" to="." method="_on_kitchen_button_pressed"]
 [connection signal="pressed" from="UpgradeButton" to="." method="_on_upgrade_button_pressed"]
 [connection signal="pressed" from="TimeButton" to="." method="_on_time_button_pressed"]
 [connection signal="pressed" from="TimeButton" to="." method="_on_upgrade_button_pressed"]
+[connection signal="pressed" from="DecorButton" to="." method="_on_decor_button_pressed"]
+[connection signal="pressed" from="DecorButton" to="." method="_on_time_button_pressed"]
+[connection signal="pressed" from="DecorButton" to="." method="_on_upgrade_button_pressed"]
