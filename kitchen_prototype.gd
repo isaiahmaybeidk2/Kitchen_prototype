@@ -29,8 +29,10 @@ func _on_serve_button_pressed():
 	sorted_plate.sort()
 	sorted_recipe.sort()
 	
+	# player does well 
 	if sorted_plate == sorted_recipe:
 		Gamedata.friendship += 10
+		Gamedata.total_friendship += 10 
 		Gamedata.coins += 10 +Gamedata.bonus_coins 
 		$OrderLabel.text = "YUMYMYMYMYM! + 10 friendship!"
 	else:
@@ -55,7 +57,9 @@ func _ready():
 	$BBQButton.visible = Gamedata.day >= 2 
 	var steps = "+".join(recipes[Gamedata.current_order])
 	$OrderLabel.text = "Order: " + Gamedata.current_order + " ("+ steps +")"
-
+	$Timer.wait_time += Gamedata.extra_time
+	$Timer.start()
+	
 func _process(_delta):
 	if not $Timer.is_stopped():
 		var steps = "+".join(recipes[Gamedata.current_order])

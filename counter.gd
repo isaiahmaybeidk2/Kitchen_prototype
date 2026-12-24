@@ -26,11 +26,26 @@ func _on_kitchen_button_pressed():
 func _on_upgrade_button_pressed() -> void:
 	if Gamedata.coins >= 20:
 		Gamedata.coins -= 20
-		Gamedata.bonus_coins += 5 
-		$Label.text = "Friendship: %s | Coins: %s\n%s: %s\n(Order: %s)" % [ 
+		Gamedata.bonus_coins += 5  
+		$Label.text = "Friendship: %s | Coins: %s\n%s: %s\n(Order: %s)" % [  
 			Gamedata.friendship,
 			Gamedata.coins,
 			Gamedata.current_regular["name"],
 			Gamedata.current_regular["line"], 
 			Gamedata.current_order
 		]
+
+
+func _on_time_button_pressed() -> void:
+	if Gamedata.coins >= 15:
+		Gamedata.coins -= 15
+		Gamedata.extra_time += 5 
+		$Label.text = "Friendship: %s | Coins %s\n%s: %s\n(Order: %s)" % [
+			Gamedata.friendship, 
+			Gamedata.coins, 
+			Gamedata.current_regular["name"],
+			Gamedata.current_regular["line"],
+			Gamedata.current_order
+		]
+	
+	

@@ -43,5 +43,16 @@ offset_right = 388.0
 offset_bottom = 464.0
 text = "Upgrade Tip Jar (20 coins)"
 
+[node name="TimeButton" type="Button" parent="." unique_id=187339612]
+layout_mode = 0
+offset_left = 222.0
+offset_top = 364.0
+offset_right = 426.0
+offset_bottom = 395.0
+theme_override_font_sizes/font_size = 16
+text = "More Time (15 coins) "
+
 [connection signal="pressed" from="KitchenButton" to="." method="_on_kitchen_button_pressed"]
 [connection signal="pressed" from="UpgradeButton" to="." method="_on_upgrade_button_pressed"]
+[connection signal="pressed" from="TimeButton" to="." method="_on_time_button_pressed"]
+[connection signal="pressed" from="TimeButton" to="." method="_on_upgrade_button_pressed"]
