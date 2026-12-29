@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://d2xpjatoov5py"]
 
 [ext_resource type="Script" uid="uid://btmxpmt7y5n71" path="res://counter.gd" id="1_wcxvy"]
+[ext_resource type="AudioStream" uid="uid://tjhavavvxhj4" path="res://Clickbutton.wav" id="2_xsn3b"]
 
 [node name="Counter" type="Control" unique_id=1381624224]
 layout_mode = 3
@@ -69,6 +70,9 @@ offset_top = 557.0
 offset_right = 94.0
 offset_bottom = 586.0
 color = Color(0.3625, 0.046137616, 0, 1)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=851625840]
+stream = ExtResource("2_xsn3b")
 
 [connection signal="pressed" from="KitchenButton" to="." method="_on_kitchen_button_pressed"]
 [connection signal="pressed" from="UpgradeButton" to="." method="_on_upgrade_button_pressed"]

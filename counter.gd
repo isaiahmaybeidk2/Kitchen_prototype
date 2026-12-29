@@ -21,10 +21,12 @@ func _ready():
 	]
 	
 func _on_kitchen_button_pressed():
+	$AudioStreamPlayer.play()
 	get_tree().change_scene_to_file("res://Kitchen_prototype.tscn")
 
 
 func _on_upgrade_button_pressed() -> void:
+	$AudioStreamPlayer.play()
 	if Gamedata.coins >= 20:
 		Gamedata.coins -= 20
 		Gamedata.bonus_coins += 5  
@@ -38,6 +40,7 @@ func _on_upgrade_button_pressed() -> void:
 
 
 func _on_time_button_pressed() -> void:
+	$AudioStreamPlayer.play()
 	if Gamedata.coins >= 15:
 		Gamedata.coins -= 15
 		Gamedata.extra_time += 5 
@@ -50,6 +53,7 @@ func _on_time_button_pressed() -> void:
 		]
 	
 func _on_decor_button_pressed() -> void:
+	$AudioStreamPlayer.play()
 	if Gamedata.coins >= 25:
 		Gamedata.coins -= 25
 		Gamedata.has_decoration = true 
